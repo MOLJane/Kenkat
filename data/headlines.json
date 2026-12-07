@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-06T18:32:59.232912+00:00",
+  "generated_at": "2026-12-07T00:48:43.669350+00:00",
   "count": 16,
   "items": [
+    {
+      "source": "VOCM",
+      "title": "Grand Chief Hopes Report Will Bring Better Future for Innu Children",
+      "link": "https://vocm.com/2026/12/06/319003/",
+      "snippet": "The Grand Chief of the Innu Nation hopes the report into children in care will result in \"a better future for Innu children.\" The document was release...",
+      "pub": "Sun, 06 Dec 2026 18:45:46 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/jodie-ashini.png"
+    },
     {
       "source": "VOCM",
       "title": "Residents Invited to Complete Questionnaire Ahead of 2027 Provincial Budget",
@@ -59,35 +67,59 @@
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/russell-noseworthy.jpg"
     },
     {
-      "source": "VOCM",
-      "title": "Bay Roberts Highlights Traffic Calming in Municipal Budget",
-      "link": "https://vocm.com/2026/12/06/318985/",
-      "snippet": "Issues around speeding are not just about hitting the larger centres across the province, with one mayor saying his municipality is set to spend hundr...",
-      "pub": "Sun, 06 Dec 2026 13:03:53 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/07/your-speed-limit-scanner.jpg"
-    },
-    {
       "source": "Google News Canada",
-      "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack - CBC",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHJZTWdtanJ4Ymk1NXR1SUlCR1kxa2p1al9oaFdPQzYyOEZaczUwaFVGYVNqaVdVTE9SVmNVNEhMVW41OUNfcWZxdVR3M1EzSEpPa1FHQ0RSazNfSE5RVjhSM3lSOHg4WjBrTFVLTm5DOTdITXdINE1uZERWSGh0UFdXc0tSUU1qZTl2MGpXZEdaYS12WG5OczFn?oc=5",
-      "snippet": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack &nbsp;&nbsp; CBC Pakistan accuses Indian spy agency of planning attack at Canadian-backe",
-      "pub": "Sun, 06 Dec 2026 15:57:34 GMT",
+      "title": "École Polytechnique victims honoured with ceremonies across Canada - Global News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZDZuTF9zR1dGWmhZV0g3ZHgwTkJWN1AyUG5XQ0dJU3dpOWdhUWVKRklFZ2lTZl9ScHZoLTFGYmJzVVVKcDR0UkEwLWNxdGVSR3lEZXRHYl9ReGIwVXhZWmw5YVlGMUtMdWpaUkt0SG5fNnlmRUZrclEtVHZRNzlNc192Vk1YdmtoNFM0Qg?oc=5",
+      "snippet": "École Polytechnique victims honoured with ceremonies across Canada &nbsp;&nbsp; Global News Montreal to mark Polytechnique anniversary with annual commemorations &nbsp;&nbsp; CityN",
+      "pub": "Sun, 06 Dec 2026 23:34:44 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "U.S. Senate Democratic leader Chuck Schumer won’t run in 2028 - CTV News",
+      "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu - CBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42M0lPWklBOWQ3M3lvNlBhVjhMejFCTjVqZXBhLUlIYW1KVmFmZVI0aDFxLU1tbjBqakMwa0tveVdINjAtV2xpc1hZZGxCd1JmOGlrOFQ3bzBfMjE3X1pFdVVWR0hGZ0pWOEU0V2RpX1doSGt5?oc=5",
+      "snippet": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu &nbsp;&nbsp; CBC Not absolutely sure he has a majority, Eisenkot decides it’s now or ",
+      "pub": "Sun, 06 Dec 2026 22:27:27 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "Saskatchewan child shot and killed in Esterhazy - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS29zMHNhRmhIQ0dXZVE1M1NHNlhhWkwxWDd2ZUVnZVczY0YwcGlaQk9zWWVmcFdydnhEaVNhNnlneWFSRzE2Qk40WlV0dTBZTlNsT2pka09XRWNHbnZWX0hhNFAyNXdQc0tvTWtkb2dMcE05aW5QeWlOR1NFUzU3aTlPVFcwN0xDZzIya0xvRQ?oc=5",
+      "snippet": "Saskatchewan child shot and killed in Esterhazy &nbsp;&nbsp; CTV News See more headlines & perspectives on Google News",
+      "pub": "Sun, 06 Dec 2026 21:38:17 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "U.S. Senate Democratic leader Chuck Schumer won’t run in 2028, ending a career that’s shaped his party - CTV News",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU3N0RW9KX1NyZ3piQTJLc2R5cXRBZDRYbTVPcHk5OWZkWGxGLW96Nl93U21vMERiTVd3d3J2UzFsd2F4cENYZnZsV1BGUDUxanFxZGRLQ1dYaVFYRmprUHNXenZadnlDUlFTajhmZFBlZ1FGMlNFTEVoODVrVzZQOTRla1Q1X0pIXzlCVUtFX1FvcHlDaHdVMG5QTDE?oc=5",
-      "snippet": "U.S. Senate Democratic leader Chuck Schumer won’t run in 2028 &nbsp;&nbsp; CTV News Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run &",
+      "snippet": "U.S. Senate Democratic leader Chuck Schumer won’t run in 2028, ending a career that’s shaped his party &nbsp;&nbsp; CTV News Chuck Schumer, Senate Democratic Leader, Won’t Seek Re-",
       "pub": "Sun, 06 Dec 2026 12:56:28 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Remembering Those Lost in the Montreal Massacre - VOCM",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JWjczOU53VXFPdG1aR2tVd2tVbXRudG1HNFRXX0FkUmJLcnNJcF9PS1AzYVVJc0tFVTNtdU1FdnRGa2xHUmhQaXBDdw?oc=5",
-      "snippet": "Remembering Those Lost in the Montreal Massacre &nbsp;&nbsp; VOCM Ecole Polytechnique victims honoured with ceremonies across Canada &nbsp;&nbsp; Global News Montreal to mark Polyt",
-      "pub": "Sun, 06 Dec 2026 09:49:00 GMT",
+      "title": "Canadian Armed Forces heading to Rankin Inlet - CBC",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUxCZkExT0p4dkhwcWg4M09IVlNPbU5GT0JvdzZ0M3phWlNTcXV0N25PMXpHb2o5WEJkRFZ6cnoteXJ1T2tDbmk0SFBkcTg2czgtVWlxdHBIUExNcEZVM0szTFAtNUFJRTJfYXFaQnh6cWlFWFN5aFVnT1ZNWHh4bUhVZ2dLTmNIRk55VmltQmFmcjRY?oc=5",
+      "snippet": "Canadian Armed Forces heading to Rankin Inlet &nbsp;&nbsp; CBC See more headlines & perspectives on Google News",
+      "pub": "Sun, 06 Dec 2026 15:39:20 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "Canadian man missing for days in Latvia found dead in Riga canal: state police - CP24",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclhKUXl6Z0ZXQ1M0MUxzeEpLZWZUdnhKZG9UTklmQ1ZIem9ka2VRV1k1T3B5dmhOTHJkcldhNUR6NFBHcTZzV2p6bnVhTlFoQ1I1RG5FUE41ajdCa2MxS0Q5c2JTVmp0ZEFmWGZHYkZMMU8xNUF4a3dEcWtmVHJJdlFoZU1qYTQzQTBQTU1hSjRySFNUTGNpeV9iZTVnVFA2S3VCdVY0SmV0LS11Vmp1RWhGdGhENnFGc192OGk2QQ?oc=5",
+      "snippet": "Canadian man missing for days in Latvia found dead in Riga canal: state police &nbsp;&nbsp; CP24 See more headlines & perspectives on Google News",
+      "pub": "Sun, 06 Dec 2026 22:15:48 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "One of two wanted men in Perth park homicide arrested - CityNews Toronto",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmRhQnd2ZGM1UmtpWW1tMkdfVWF4WE5aZ3d6LTNqYVctRGtTMjFlc2VKRW1BMDFzM21BN0FaUDBOLXVoM1o5SXZqTkFjU3hUVGRCMXI1VndjeWRicGhOZGtxeU1sMFpDS2dGa1c3U3F6WW1UdVRDVkk1ZnJiWlQySGVrRVY?oc=5",
+      "snippet": "One of two wanted men in Perth park homicide arrested &nbsp;&nbsp; CityNews Toronto Police arrest 1 of 2 Ottawa men wanted in Last Duel Park homicide &nbsp;&nbsp; CBC One of two Ot",
+      "pub": "Sun, 06 Dec 2026 18:51:00 GMT",
       "image": ""
     },
     {
@@ -96,38 +128,6 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0dvanNOd0o5cTlJc1Zqb3JNTnNkczJPRWR5dFlwZVRQZ3lGNjZrTEFUOWE1WUNzZnRfSnUzVnF0TDFXU25RWC00Zy1oTG91aVhSTER1QkJYYUFVZjcwLXAyLXNaeTZ2V0pLYTBuQVk2MFlDNTQyRGRvSEt3WmdHdTl0WEc2VWQ3MFFoNHc3Y01nX2kxSHlrUlhWa1pTNWtOWmpFNlFORS1WNVdCWGNLUnBLX2EwSDZ2OHFLOGdNWjhPY2V5cU5TUnZTRQ?oc=5",
       "snippet": "‘Significant reservations’: Bill C-39 now before the Senate raises concerns among some groups &nbsp;&nbsp; CTV News Is C-39 a test of the trust Canadians have placed in Mark Carney",
       "pub": "Sun, 06 Dec 2026 02:02:00 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "‘This is gross’: Suggested fund transfer from police to fire department prompts ire from Calgary councillors - CBC",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVEJxOXRBZFNxM2N5Z0FLb1dINklNMU9MNURBVE9PVHRJZW9ZY3JEODBsdFVQRl82ZFN0dTZKMS1LR09ILXpKclo2aTJzU0pMMk9IYWplaV9Wekllc09qQlpGdVh1SlBtQXdpZzM0a1o0MnpRc1ZiQ2poaGtFNXRvRmpaUEtxazdOMG80?oc=5",
-      "snippet": "‘This is gross’: Suggested fund transfer from police to fire department prompts ire from Calgary councillors &nbsp;&nbsp; CBC 'Embarrassing:' Council fends off proposal to cut $28 ",
-      "pub": "Sat, 05 Dec 2026 21:44:54 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "Firing squad executes former U.S. Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people - paNOW",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUG9WS2JBeWJVVEwtOEI5N2hOUG5ZdzI3Z09lTy1SYTNuanZQREo1SlA2cFV6d295LXlsSHpyeDRIRmFsTDVqR0I1eGxkakhLRXlvaG1EcHNidUV1MGVmb3NSMUV6cHZNR1FWZUJqWUp5T09lOG1NX2t4VDRuZERQblVueWNGTWNJUWE4cnpkUGNoSXBHeWVXYnllLWJwcV9MMjhZSHF0dUNoM0I2bDJGbDY1QU1zYURJVDh1WWtITQ?oc=5",
-      "snippet": "Firing squad executes former U.S. Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people &nbsp;&nbsp; paNOW U.S. army executes Fort Hood shooter by firing squad at same base",
-      "pub": "Sat, 05 Dec 2026 23:49:54 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "Canada's Armed Forces heading to Rankin Inlet - CBC",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUxCZkExT0p4dkhwcWg4M09IVlNPbU5GT0JvdzZ0M3phWlNTcXV0N25PMXpHb2o5WEJkRFZ6cnoteXJ1T2tDbmk0SFBkcTg2czgtVWlxdHBIUExNcEZVM0szTFAtNUFJRTJfYXFaQnh6cWlFWFN5aFVnT1ZNWHh4bUhVZ2dLTmNIRk55VmltQmFmcjRY?oc=5",
-      "snippet": "Canada's Armed Forces heading to Rankin Inlet &nbsp;&nbsp; CBC See more headlines & perspectives on Google News",
-      "pub": "Sun, 06 Dec 2026 15:39:20 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "'It's surreal': B.C. man survives crocodile attack in Mexico - CBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zVUVGUTF2bUhndk5UblROcjREYkJoSlpmYWN2UEcyZjJyNHBhME96ZURPTHg2MjdpN0dFci02Zi1TSUhjZzlSbGFoSHBKQWZRNjVsc3ZOZmt4eEM3VEItNjdBT0c3S1RDWHI4QzNudmJSdURfVmhTenY1UQ?oc=5",
-      "snippet": "'It's surreal': B.C. man survives crocodile attack in Mexico &nbsp;&nbsp; CBC Canadian tourist attacked by crocodile on Mexico beach: reports &nbsp;&nbsp; Global News Swimmer maule",
-      "pub": "Sat, 05 Dec 2026 22:40:00 GMT",
       "image": ""
     }
   ],
