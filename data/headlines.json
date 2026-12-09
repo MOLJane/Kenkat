@@ -1,85 +1,93 @@
 {
-  "generated_at": "2026-12-09T05:13:05.815335+00:00",
+  "generated_at": "2026-12-09T19:12:28.145701+00:00",
   "count": 16,
   "items": [
     {
       "source": "VOCM",
-      "title": "VOCM Cares 50/50 Jackpot Climbs to $180,000",
-      "link": "https://vocm.com/2026/12/08/319195/",
-      "snippet": "Today is the final day to get your tickets for the VOCM Cares Foundation's Fall 50/50 draw. The jackpot has grown significantly in recent days, with t...",
-      "pub": "Tue, 08 Dec 2026 21:40:01 +0000",
+      "title": "Family of CBN Nursing Home Victim Hoping for Settlement with Province, NLHS",
+      "link": "https://vocm.com/2026/12/09/319370/",
+      "snippet": "The family of a woman who died in a Conception Bay North nursing home five years ago after drinking a chemical that was in a medicine cup next to her ...",
+      "pub": "Wed, 09 Dec 2026 18:57:37 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2023/09/carbonear-long-term-care-private-josiah-squibb-memorial-pavilion-2.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "Federal Competition Bureau Investigating Spring Financial Following ‘Hundreds’ of Complaints",
+      "link": "https://vocm.com/2026/12/09/federal-competition-bureau-investigating-spring-financial-following-hundreds-of-complaints/",
+      "snippet": "The federal Competition Bureau is investigating \"hundreds of consumer complaints\" about alleged \"criminal deceptive marketing\" by online lenders Sprin...",
+      "pub": "Wed, 09 Dec 2026 18:30:20 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2023/11/visa-mastercard-credit-cards-online-shopping-money.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "City of St. John’s Releases Latest Accessibility Plan",
+      "link": "https://vocm.com/2026/12/09/319354/",
+      "snippet": "The city of St. John's has finalized and published its accessibility plan for 2027-2029. It outlines 35 goals, and 94 actions to reduce barriers over ...",
+      "pub": "Wed, 09 Dec 2026 18:06:33 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/accessibility-wheelchair-disability-parking-spot-blue-zone-parking-spot.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "VOCM Cares 50/50 Raffle Winner Takes Home $106,000",
+      "link": "https://vocm.com/2026/12/09/vocm-cares-50-50-raffle-winner-takes-home-106000/",
+      "snippet": "The size of the jackpot may have come as a complete surprise, but one St. John's woman and her daughter are $106,000 richer thanks to the VOCM Cares 5...",
+      "pub": "Wed, 09 Dec 2026 18:06:32 +0000",
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/09/vocm-cares-50.jpg"
     },
     {
       "source": "VOCM",
-      "title": "Mil Rates Going Down, but Property Tax Increases Possible as Mount Pearl Tables 2027 Budget",
-      "link": "https://vocm.com/2026/12/08/mount-pearl-budget-2027/",
-      "snippet": "The city of Mount Pearl has tabled its budget for 2027, and while mil rates are going down, residents may still see an increase in their property taxe...",
-      "pub": "Tue, 08 Dec 2026 21:00:25 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/city-of-mount-pearl-stock-photo.jpg"
+      "title": "Board of Trade Calling for Changes to Workers’ Compensation System",
+      "link": "https://vocm.com/2026/12/09/319351/",
+      "snippet": "The Board of Trade is calling for a more efficient and predictable Workers' Compensation system. The Board of Trade's submission to a statutory review...",
+      "pub": "Wed, 09 Dec 2026 16:59:00 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/05/board-of-trade-st-johns.jpg"
     },
     {
       "source": "VOCM",
-      "title": "Two Newfoundlanders Taking Part in Upcoming World Juniors",
-      "link": "https://vocm.com/2026/12/08/two-newfoundlanders-taking-part-in-upcoming-world-juniors/",
-      "snippet": "They won't be playing, but a couple of Newfoundlanders are heading to Alberta to participate in the World Juniors. St. John's-born A.J. Murley is join...",
-      "pub": "Tue, 08 Dec 2026 20:54:13 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/02/hockey-canada-olympics-generic.png"
+      "title": "Premier Offers No Timeline for Response to Churchill Falls Findings",
+      "link": "https://vocm.com/2026/12/09/319360/",
+      "snippet": "Premier Tony Wakeham will not speak with media today in response to the release of the IRC's analysis of the latest Churchill Falls agreement - and th...",
+      "pub": "Wed, 09 Dec 2026 16:54:49 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/tony-wakeham-1-1.jpg"
     },
     {
       "source": "VOCM",
-      "title": "Virtual Information Session on Service Animals Happening This Week",
-      "link": "https://vocm.com/2026/12/08/319279/",
-      "snippet": "The Newfoundland and Labrador Human Rights Commission is hosting a virtual event this week to talk about service animals. The information session is b...",
-      "pub": "Tue, 08 Dec 2026 20:05:59 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2019/09/Service-Dog.jpg"
+      "title": "Opposition Looking for Answers from Premier on Churchill Falls Concerns",
+      "link": "https://vocm.com/2026/12/09/319347/",
+      "snippet": "The Opposition is demanding \"straight answers\" from Premier Tony Wakeham about serious concerns raised about the latest Churchill Falls deal. The Libe...",
+      "pub": "Wed, 09 Dec 2026 16:07:14 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/09/john-hogan-leader-of-liberal-opposition.jpg"
     },
     {
       "source": "VOCM",
-      "title": "Oceana Canada Defends Stand on Northern Cod Recovery",
-      "link": "https://vocm.com/2026/12/08/319263/",
-      "snippet": "Oceana Canada remains steadfast in its concern over northern cod management in the face of accusations that the environmental organization is cherry p...",
-      "pub": "Tue, 08 Dec 2026 19:42:25 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2021/05/ccfi-cod.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "RCMP Warn Against Vigilantism and Threats Made Online in Wake of Emotional, High Profile Cases and Investigations",
-      "link": "https://vocm.com/2026/12/08/rcmp-warn-against-vigilantism-and-threats-made-online-in-wake-of-emotional-high-profile-cases/",
-      "snippet": "The recent death of a dog in Birchy Bay has prompted strong emotional responses from animal lovers online, but the RCMP warns that threats of harm or ...",
-      "pub": "Tue, 08 Dec 2026 19:26:37 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2024/01/rcmp-royal-canadian-mounted-police-patch-stock-logo.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "NDP Want to Pause Churchill Falls Review, Calling for ‘Truly Independent Oversight’",
-      "link": "https://vocm.com/2026/12/08/319269/",
-      "snippet": "The NDP is calling on the provincial government to hit pause on the new Churchill Falls agreement, following recommendations from members of the forme...",
-      "pub": "Tue, 08 Dec 2026 19:05:21 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/jim-dinn-dec-2026.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "Pierre Poilievre’s Political Future in Question After Conservatives Lose Long-Held Seat in Byelection",
-      "link": "https://vocm.com/2026/12/08/319274/",
-      "snippet": "More questions are being raised about Pierre Poilievre's political future after the Conservatives lost a long-held Ontario riding to the Liberals. Bra...",
-      "pub": "Tue, 08 Dec 2026 18:18:21 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2025/05/conservative-pierre-poilievre-may-13-2025-cpac.jpg"
+      "title": "Bank of Canada Raises Interest Rate to 2.75 per cent",
+      "link": "https://vocm.com/2026/12/09/319356/",
+      "snippet": "The Bank of Canada has raised its benchmark interest rate by another quarter of a percentage point. The rate now sits at 2.75 per cent. Governor Tiff ...",
+      "pub": "Wed, 09 Dec 2026 15:19:14 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/tiff-macklem-december-2026-via-cpac.jpg"
     },
     {
       "source": "Google News Canada",
-      "title": "Former MP says he warned Poilievre hand-picking candidate would be 'terrible decision' before byelection loss - CBC",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVB0RnVKTmdwUjl1YjBuRzVfSndGRE5zOXhrc2ROOXdIZVRsYW9OcDQ3UDB2Sk84bUdfTzFJYm1BMGMtT2psVHNsOGlkY2RzbkVXd1pFZ1hReld2YlRncXRNVmxUblltTE5oY0d4Q3Jyd2lxVEZCWlRiZWh2TjdLVWJEX0ljWC1ER0hMWlVHdTNfa2FpQ1FWUWgtd0RtdFhaMjMyZ1UxMGRJamRNcHlLUzRMQ1lsTjVHVWRZ?oc=5",
-      "snippet": "Former MP says he warned Poilievre hand-picking candidate would be 'terrible decision' before byelection loss &nbsp;&nbsp; CBC Eating their humble pie? Federal leaders react after ",
-      "pub": "Wed, 09 Dec 2026 01:43:47 GMT",
+      "title": "If Conservative caucus ousts Poilievre, he'd run again for leadership: source - CBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZC1qRDdnWjZGM3d1aVIxSGFUMWFFUmF1NWpWV2VfamNRaFJEUGJTZWtHVEJleXZTOGVlRHJhemc5YWFxNHhRcXBxSk9qUnRHeXdmaXc4TXZKU1I2QUVXM3pvanFqVEZNN2tieUFvczIxYUhiQXg2TzI1SVdJd3RHUnR3?oc=5",
+      "snippet": "If Conservative caucus ousts Poilievre, he'd run again for leadership: source &nbsp;&nbsp; CBC No push to putsch Poilievre – yet – after Brantford byelection loss: sources &nbsp;&n",
+      "pub": "Wed, 09 Dec 2026 18:15:08 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "ChatGPT told Tumbler Ridge shooter she was a 'red-zone risk,' assured her 'no sirens': court docs - CBC",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVdKVjYxX1pCQ3VKa0NTSThaRU1uaDB0ZWpIdVRZektkSVBhSzhfUVpYSXBneTItOGhhOVBhLWh2TjJFUkZ6SFFLbjBqMVdKN0FhWXMyT20taFVDS0Z4R0IxcEc0NmxLb0NNTFB4ZXJKdGt2U0xtLUFTbW1PS1RPWDFqeldpR1hEOU0waU5JakRpVXM?oc=5",
-      "snippet": "ChatGPT told Tumbler Ridge shooter she was a 'red-zone risk,' assured her 'no sirens': court docs &nbsp;&nbsp; CBC ChatGPT exchanged nearly 29,000 messages with shooter before dead",
-      "pub": "Wed, 09 Dec 2026 01:28:05 GMT",
+      "title": "PM Carney will not attend Modi rally on Friday: source - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVzlXZmdvNTV1a1ZxUzlDdkx6bXdmb1Z4RzQyYmFHVzhlaGQ1eHJGSS1KeUtEUlg1WXJ3U19NSGFKTGs0cUhlQkEwOHhPUDNvVVFDVWZnY0d5TUZzYXpHTmJEX2xhcVRqSmlENC1LSkxaSGJyY2RobG9uMDgzdnVpcEVvSG8tNkkxeVdPVnRGOGItenZxX09QeFJR?oc=5",
+      "snippet": "PM Carney will not attend Modi rally on Friday: source &nbsp;&nbsp; CTV News See more headlines & perspectives on Google News",
+      "pub": "Wed, 09 Dec 2026 18:06:37 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech - AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
+      "snippet": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech &nbsp;&nbsp; AP News Anand unveils new foreign policy that will be Canada's 'guiding light' ",
+      "pub": "Wed, 09 Dec 2026 16:34:24 GMT",
       "image": ""
     },
     {
@@ -87,47 +95,39 @@
       "title": "Ontario court upholds denial of potentially life-saving U.S. treatment funding for two cancer patients - CP24",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUTc2VHMzNHo5eVNpcnFwM3AwMVZ1UFFiOHNFUkFGRzNISjdkOVpYZ3lfY0taYy1neEpQMlRpd2wydFpvU053akxoZUxKdXdQODM5WXdTZFJpblJPZE5pS0VxTjdaMld0ckRiaVlYT3lxcWw2VkZiS3NXTHZVLWx6eGwzQ2lzTTE4WDdJVlM1TnR5WkExMDNfcFI2bEQweGRmdm9BaUpDOWYwTnRIczlZZTc4NERpRjg4eWpQRVE5SEhvak5LU2M5eHBhcUJfNGhoUVFTRld2bUU3M29xbVQwNkJBeG1SODlHZ2c?oc=5",
       "snippet": "Ontario court upholds denial of potentially life-saving U.S. treatment funding for two cancer patients &nbsp;&nbsp; CP24 See more headlines & perspectives on Google News",
-      "pub": "Wed, 09 Dec 2026 00:15:00 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
-      "snippet": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field &nbsp;&nbsp; Reuters AOC’s Senate bid has the progressive left scrambling &nbsp;&nbsp; Politico Dem",
-      "pub": "Wed, 09 Dec 2026 04:40:46 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations - CBC",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcms3RnBOdTR4dHd6ekxRamhPZU9HY0Z5YlR3ZUFPb0JyWDR0WGtWS2xWWjJ2alFWRkNiSk1paGxfY0tzLW5JZE1ZejJmSUFfVmwwR01wU21na3U2eTBzR0Q5WUJiVTVNWDlqRHRRcVlEbjhlcjMxR1BUc0ZUTXk2bFVWMFFWMGc?oc=5",
-      "snippet": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations &nbsp;&nbsp; CBC U.S. Plans to Oust Canadian Military From Key American-Led Exercises ",
-      "pub": "Wed, 09 Dec 2026 03:35:41 GMT",
+      "pub": "Wed, 09 Dec 2026 11:50:29 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
       "title": "Manitoba, Quebec premiers agree to set aside differences, focus on helping Canadians - The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFVMVDVMT3k1N2xBMER0SnIwaU1sZ21xVHN3YTdlcDdYbzVkV0ZVdnlIVm8zNDIwMUhIN2NnVWhEbExyTDBwWWhxMDdmdXdrd1ZsLWpTYXpXQVpMRDh2SmRmVnBfNWNqejI0UE1NdHJCamkyYks2bHBMZ2hKazAyVlFiQmxVajY4VmlueldHTnpGMXd4QVhUVDUybGJhcnJzUDZkRHFqYURpdnd0ZTYxZUdxN3ZBUjBhUmhld0hOaWQ?oc=5",
-      "snippet": "Manitoba, Quebec premiers agree to set aside differences, focus on helping Canadians &nbsp;&nbsp; The Globe and Mail Premiers shake hands to ease Bill 21 tensions, urge Ottawa for ",
+      "snippet": "Manitoba, Quebec premiers agree to set aside differences, focus on helping Canadians &nbsp;&nbsp; The Globe and Mail Cracks in premiers’ unity on display after Bill 21 spat &nbsp;&",
       "pub": "Tue, 08 Dec 2026 10:26:35 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Winter in Canada will see ‘less severe’ Arctic air blasts, officials say - Global News",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTA4eGFkQ3Y0MVY5NHI5REFrY0QtYkRFWUYySk9iVW9tdlhsX0NRUXJKc0k0M3poci1EYW92YzNoR09jZjZRVTl6eW5pajdUSEh5T1o0WkRFZ2VZSFJZQ2t2cTZ1RGlsMTF0Yy1hUW15VTFsM2NFdXgwd005Y20wN3Z6Sng0QTMxMmc?oc=5",
-      "snippet": "Winter in Canada will see ‘less severe’ Arctic air blasts, officials say &nbsp;&nbsp; Global News Environment Canada forecasts a warmer-than-average winter across the country &nbsp",
-      "pub": "Tue, 08 Dec 2026 19:49:13 GMT",
+      "title": "Ford says government could put minister in charge of Toronto ‘to straighten out their house’ - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeEdjSnRaRF93a3pxaVFnbzV0OGExU1R2cFpwTjc4WThkYnZFWG9acWZtU01ERXB0SUFjVXlUWl9iYkJxeUhzczlMOENHOXJFUXAxeU9fS3kya2lfeVZYUjdXcmRWeTc2WVo0Sk1oSkJOS0s3aFV4eXhHejVWOU8wQ0p1aFdsMHE4WDhkNkFHNWtWR1FvcUFhME5rYWN4NzRpeWxsU1EwdW1wV25BOG8tcjROUmZNNWxpQ3hhNWtqZzcxbGFRc3hhS3pn?oc=5",
+      "snippet": "Ford says government could put minister in charge of Toronto ‘to straighten out their house’ &nbsp;&nbsp; CTV News See more headlines & perspectives on Google News",
+      "pub": "Wed, 09 Dec 2026 17:28:37 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "B.C. Premier’s return-to-office order to cost province millions, leaked documents show - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlF4c1pnRFlNSGJmellJZUk3QTBJbW52YU1JLWVTMTNzdm93UmpqaGN4aGxTZ1AySkQ3NXVQSXNVUDFJVjBhRDU4Q2U3cndVMUtYZXVkNTd6cEZ5Zy1WMHRSRDdhTGllT3FKV3B6YXZMcml4R192Ukl3VFdGYkhzVmVKRHJrTW9JTHdmUXZ6dkVWcm5STVNVeExiU29sdw?oc=5",
-      "snippet": "B.C. Premier’s return-to-office order to cost province millions, leaked documents show &nbsp;&nbsp; The Globe and Mail BC government’s return-to-office sets back women, families, r",
-      "pub": "Tue, 08 Dec 2026 20:22:26 GMT",
+      "title": "Tumbler Ridge shooter displayed ‘threat enhancers’ used by FBI: court filing - Global News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hQzR1cG1uX2xNcW1iYTB1dERud3pwbHM2cXNZdG5tWmRoUTlzcHJ6bWF0SktUTHc2cjB3anJ3MWpNSURvTHpiXzBZd3hoN0RaMG45WERndmdPWThYbjZVbnB3OENmTkVIc3BlUmJJa0hBY3k3YW4zMm5GUQ?oc=5",
+      "snippet": "Tumbler Ridge shooter displayed ‘threat enhancers’ used by FBI: court filing &nbsp;&nbsp; Global News ‘Barbie with a body count’: Disturbing ChatGPT exchanges with Tumbler Ridge sh",
+      "pub": "Wed, 09 Dec 2026 13:02:21 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "How a young woman with an intellectual disability spiralled into violence, addiction and a tragic death - CBC",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSTNFNEVfaEVfakxZMHVsMUMtUE9iaDZYeUxnOWVMeUdhdlNPNHF4YTl6dlpDSDVEWjA1V0R2WndhczFJMHd4MVl1VVZoNVFMYUIyZnZlSXdTUFhSeTIxLWhQR0JZQlQ5VlkwQmVSYmx6ZExzU3JrdTAwWkNMekQ3Wks0bjU2eHBKX3VmeFJxOA?oc=5",
+      "snippet": "How a young woman with an intellectual disability spiralled into violence, addiction and a tragic death &nbsp;&nbsp; CBC",
+      "pub": "Wed, 09 Dec 2026 13:19:07 GMT",
       "image": ""
     }
   ],
