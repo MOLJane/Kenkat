@@ -1,10 +1,42 @@
 {
-  "generated_at": "2026-12-16T18:32:22.407249+00:00",
+  "generated_at": "2026-12-17T00:40:54.875279+00:00",
   "count": 16,
   "items": [
     {
       "source": "VOCM",
-      "title": "Privacy Commissioner Recommends Release of More Details In Recent Audit",
+      "title": "11 Recommendations Listed in Report on Gender-Based Violence",
+      "link": "https://vocm.com/2026/12/16/320097/",
+      "snippet": "A provincial task force on gender-based violence has released an interim report outlining exactly what the government needs to do to address the epide...",
+      "pub": "Wed, 16 Dec 2026 21:30:20 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/minister-lela-evans-2-vocm-news.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "Energy Minister Responds to Opposition’s Call for ‘Reset’ on Churchill Falls Agreement",
+      "link": "https://vocm.com/2026/12/16/320073/",
+      "snippet": "Energy Minister Lloyd Parrott is firing back at Opposition Leader John Hogan's suggestion that now is the time for a \"reset\" on Churchill Falls. Hogan...",
+      "pub": "Wed, 16 Dec 2026 19:37:33 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/lloyd-parrott.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "St. John’s Couple Face Additional Charges Related to Sexual Offences Against Children",
+      "link": "https://vocm.com/2026/12/16/320098/",
+      "snippet": "A man and a woman are facing dozens of additional charges related to sexual violence involving children. The Constabulary launched its investigation i...",
+      "pub": "Wed, 16 Dec 2026 19:36:31 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/08/rnc-police-buick.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "Natuashish Man Facing Nearly 20 Charges Following Multiple Incidents",
+      "link": "https://vocm.com/2026/12/16/320094/",
+      "snippet": "A 29-year-old man from Natuashish is facing nearly 20 charges following incidents in both Sheshatshiu and Happy Valley-Goose Bay several days apart. M...",
+      "pub": "Wed, 16 Dec 2026 19:12:21 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2024/01/rcmp-royal-canadian-mounted-police-patch-stock-logo.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "Privacy Commissioner Recommends Release of More Details In Travel Nurse Contract Audit",
       "link": "https://vocm.com/2026/12/16/320059/",
       "snippet": "The privacy commissioner is recommending that NL Health Services release some of the information redacted from a recent Access to Information request ...",
       "pub": "Wed, 16 Dec 2026 18:29:05 +0000",
@@ -20,6 +52,14 @@
     },
     {
       "source": "VOCM",
+      "title": "Owner of Stuffy Riders Pleased with Response Following Reopening",
+      "link": "https://vocm.com/2026/12/16/320077/",
+      "snippet": "The owner of Stuffy Riders is pleased with the response his business has received since reopening at the Village Shopping Centre. Things got off to a ...",
+      "pub": "Wed, 16 Dec 2026 16:50:14 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/stuffy-riders.jpg"
+    },
+    {
+      "source": "VOCM",
       "title": "New Cove Road Partially Closed as Crews Tend to Water Main Break",
       "link": "https://vocm.com/2026/12/16/new-cove-road-partially-closed-as-crews-tend-to-water-main-break/",
       "snippet": "A water main break has forced the temporary closure of a section of New Cove Road. The road is closed to traffic between Elizabeth Avenue and Argyle S...",
@@ -27,107 +67,67 @@
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2025/06/construction-generic-2.png"
     },
     {
-      "source": "VOCM",
-      "title": "Province Increasing Winter Fuel Subsidy for Coastal Labrador Residents",
-      "link": "https://vocm.com/2026/12/16/320037/",
-      "snippet": "The provincial government is increasing the winter fuel subsidy for residents on the coast of Labrador. The province announced a one-time home heating...",
-      "pub": "Wed, 16 Dec 2026 16:03:24 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/furnace-oil-fuel-home-heating.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "Windy Night in Metro with Gusts in Excess of 100 km/h",
-      "link": "https://vocm.com/2026/12/16/windy-night-in-metro-with-gusts-in-excess-of-100-km-h/",
-      "snippet": "It blew in dramatic fashion last night, gusting to speeds justl above 100 km/h. Environment Canada's data collected at St. John's International Airpor...",
-      "pub": "Wed, 16 Dec 2026 16:03:08 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/01/wind-waves-windy-cape-spear.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "Weekend Storm Proved Challenging for Power Crews",
-      "link": "https://vocm.com/2026/12/16/weekend-storm-proved-challenging-for-power-crews/",
-      "snippet": "That storm which pounded central Newfoundland and the northeast coast on the weekend proved to be quite a challenge for the utilities, replacing poles...",
-      "pub": "Wed, 16 Dec 2026 16:00:01 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/nl-power-storm-damage-4.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "Province’s Trap House Tip Line Now Taking Calls",
-      "link": "https://vocm.com/2026/12/16/320054/",
-      "snippet": "The province's promised trap house tip line is now taking calls. The tip line was launched to allow residents to report suspected criminal activity at...",
-      "pub": "Wed, 16 Dec 2026 15:28:45 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2023/11/cell-phone-stock-photo-iphone-text-call.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "Man Charged Following Serious Assault in Carbonear",
-      "link": "https://vocm.com/2026/12/16/rcmp-take-one-into-custody-following-alleged-assault-forcible-confinement-in-carbonear/",
-      "snippet": "A 38-year-old is facing charges following a serious assault at a home in Carbonear. Trinity-Conception RCMP were called to the home last evening and t...",
-      "pub": "Wed, 16 Dec 2026 14:57:14 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2019/06/RCMP-Police-Car-Logo-Stock-2.jpg"
-    },
-    {
       "source": "Google News Canada",
-      "title": "Senate passes Carney's major projects bill without amendments - CBC",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4YjdFVXN5WVB6Mm1wNHk4bEgtbm5VclBCRFVuNEw4UVFiTGc2RTVVZmFmUGNGaEhTaDMwMTFtUlBMT1dpVHEybUppXzhZSk01VjZCSU51U1FBck9IemdpVjhOSWJUQ0xINXF5bW5NMTZLQ1k?oc=5",
-      "snippet": "Senate passes Carney's major projects bill without amendments &nbsp;&nbsp; CBC See more headlines & perspectives on Google News",
-      "pub": "Wed, 16 Dec 2026 17:47:39 GMT",
+      "title": "Canada links Iran to shootings at Toronto synagogues and US consulate - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HeVkzTWlVNThtMHllOGZMWGhBTXBVd3pIZDd4VTFCWEJJSXk1anRVanBpZjFFX29Ta1FPS0h0ejdvb3VGdGFIZy10OW9rYm1zN0tkclVwWFpYNW8?oc=5",
+      "snippet": "Canada links Iran to shootings at Toronto synagogues and US consulate &nbsp;&nbsp; BBC CSIS director links Toronto synagogue, U.S. consulate shootings to Iran &nbsp;&nbsp; CityNews",
+      "pub": "Wed, 16 Dec 2026 21:26:27 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks - Toronto Star",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3lXbkFrNXR5b2ktUlhyZFhfVlRwUVFMeTJqU1lvUldqV1pYSmtGNUMxRF95VzhUZ1htSWpUWXBOZUlNNEMtZzRZa0N4dmZ2WjhsS0owVGUxXzJVWkN6d19PbmJ4RklkVzdPUXFsWnNNX2FwOHBadUs1dmE0LW1KYVN3MGREWmlhLXZJeFQzbExLOTVSLU9EVno2YVBTeDdENFhOVk9Oc1lYRjhjVUFuRmstQWNEZmV5RGI2eF9hQ3loTDF0SU1VTHdSd0lmeDFGejNFTkw3bXVQcW9ORFU3N3l5SHZNbjdMdjF4MXhxR3ZtLTg1OVhBUG5JZnFoY3U2bWlvcVU0UFJnTWM?oc=5",
-      "snippet": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks &nbsp;&nbsp; Toronto Star How much cash should you keep on hand in case of a major cybera",
-      "pub": "Tue, 15 Dec 2026 22:00:00 GMT",
+      "title": "How much cash should you keep on hand in case of a major cyberattack? Here's what some suggest - CBC",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZWNtTm9ZVzl5aGpJQTRSM0g3RUM4TDZsTTVXdDlVNHZjc0VDMHFWOWNCNmR3VXdjRTF5UkxuTnY5SWtrbDJDTEpUR01xako5OUtoaC1YVHhYN1N3b0pJWms1WGE3T0xmRDF2bDBTUzJLeUlhMU9mbVNKd05UYnhKbmIwZGJmS2ZxTkFvenFR?oc=5",
+      "snippet": "How much cash should you keep on hand in case of a major cyberattack? Here's what some suggest &nbsp;&nbsp; CBC How much cash should you keep on hand in case of a major cyberattack",
+      "pub": "Wed, 16 Dec 2026 20:37:04 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Prime Minister Mark Carney to hold year-end news conference - CBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xMUVGR3czdWNMZkE4dUtQOXIzS3llN1JEbVdaU09VQkwydHhjaklJVG5rXzRzRVFrQWhyNTBMS0k5VXVRNi1OWTVGYk9VeGppNkJHVWdFOVg0UGhYXzVJaGhreFUxVDhfbFNUdHdQSG5sMzc0c1lHZGFBanVLSGc?oc=5",
-      "snippet": "Prime Minister Mark Carney to hold year-end news conference &nbsp;&nbsp; CBC See more headlines & perspectives on Google News",
-      "pub": "Wed, 16 Dec 2026 17:11:30 GMT",
+      "title": "B.C.'s deficit — now $14B — will take years to fix: finance minister - CBC",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbkpmbVZSaHY5TjZiZXViM21kdGNDdVlXbEFsS2tMVV9WdnN6by1PQXN3aGVfUUV3d1FRMG56V2YwbTlJX25PcXBud3hiVlVwc2wwNUVBbU5SWEdwY2VaYVN4UWxhZ0dLbWItSzIzd2Z0eVNzbGd6MTBkZVhyNmJXNWhvSWs3UzlaRWREVXlaWExOY28?oc=5",
+      "snippet": "B.C.'s deficit — now $14B — will take years to fix: finance minister &nbsp;&nbsp; CBC B.C. faces years-long road to clear $14-billion deficit, Finance Minister says &nbsp;&nbsp; Th",
+      "pub": "Wed, 16 Dec 2026 21:03:48 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Ford government to introduce changes protecting homeowners who defend their property from intruders - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdy04UTNCMjNFSzJ4OUxWVVZmMmRERkJSMV90WnRUYmVwOG5uRzVXRXJ3b1FFWkJGaVNRNFZLdjVKeU1MUk0tZW8teUxWbDNaVVAxSWFQUEE2Y1dWZVJ6aWY4UzQwUEVfRjYwdE5iakFXWnowRnIzVWs1c0Jfb2R5MEVrN21vQlpxQmFvV2FzdzFVN19jZWhLQTBuZDMxdXoxaG8xbVlqS1VOVXYtV3htRl9jSDdZS0pZOHpmYmMxMDJ5VUd0engzaGFFTVhHMzZiS055Y2R4RS1jNFo4U2N6Q01QSnBDR3BVZUM5Y21MSU1pZw?oc=5",
-      "snippet": "Ford government to introduce changes protecting homeowners who defend their property from intruders &nbsp;&nbsp; CTV News Ford pushes Carney for stronger home invasion self-defence",
-      "pub": "Wed, 16 Dec 2026 15:54:45 GMT",
+      "title": "Man charged in connection with alleged kidnapping of Australian tourists in Vancouver - CityNews Vancouver",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEZGa2xiN3pLQ1J5UElMYi1UVHlYRzRzWmlzMV85LVBXS0IzaWNQZ0ZnR0ZoRGJ5dVg1b2FzSGY1YXZ0TXAxM1AxR1ZJM2dQcDUtS2M1WjFRcWNVRl9BYjFHbm5ORVNGSy1wQmJQZ2lsM0FPa1c1ZHpzcHo3NlVINWFIWUhJeUt3dHhKX2l0cGx1TDNkTDNnQnN5WmMxdlFBQnV1T1hjYjFQV245S3gw?oc=5",
+      "snippet": "Man charged in connection with alleged kidnapping of Australian tourists in Vancouver &nbsp;&nbsp; CityNews Vancouver Charges approved after tourists kidnapped in Vancouver &nbsp;&",
+      "pub": "Wed, 16 Dec 2026 17:35:45 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Coun. Josh Matlow calls for TTC CEO to ‘step aside’ amid conflict of interest allegations - CityNews Toronto",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkJaY2J6VnZJRnczMHNNVUo4NWh6X3M4eUZQb3BWOUVjeFZGc3J3ZlBPRGtEZ2t0anhfRzVsb1ltZ0x1R0pjZ0IzNFF3STl3T3pKTGpoNVFlalBpRHI5ajJBSkNVQTlHUDBfS2NuTDZtcm4yWlRBVnM1SmdYVWtzcjVDMFFuTDJmU1g0UmJvOHZMZ3pMN1lVMjVnSEw5eFl5?oc=5",
-      "snippet": "Coun. Josh Matlow calls for TTC CEO to ‘step aside’ amid conflict of interest allegations &nbsp;&nbsp; CityNews Toronto TTC to cancel per diems for external consultants as CEO grap",
-      "pub": "Tue, 15 Dec 2026 19:42:00 GMT",
+      "title": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21 - CBC",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWdvNkZReGgyX0FxQ1dQcHpSQllpX0xva3VYRE9wNmRiZ1ZVRE1tbHFoQ3F2T3RLZ1RsRURYMEphclZzYkNvcEx1WVhUTFA0R2tlYlFzalp1SzZWbTZoNUlscFFFNlphYzJTWE1qdDQtdURVdDRObHhQMnJwdjZiNlhFSQ?oc=5",
+      "snippet": "Court upholds decision allowing Quebec judges to wear religious symbols despite Bill 21 &nbsp;&nbsp; CBC How Bill 21 ruling opens door to new challenge of Quebec’s secularism laws ",
+      "pub": "Wed, 16 Dec 2026 09:12:27 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Special weather statement for significant snowfall in Montreal has been cancelled - Montreal Gazette",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1dIM3d3YmJrYU8yR1BYdldoRWFrcklxTm0wb2Z1LWRON05VYXlJd0l3T0Fwclh6N0dRcWRWWGhRVGVpTm53c2xLUV9SeUV0YUFwTGZGbmZYQmRLWno3UGJuSnAtaWF3U0pWX2xUZWtSLUJBSnNSdTNkNDd3WlI0cGRkUFZXbGtXalBUdTlqWWJSSGtvbFRTVm5FV1lvTF9WYTR3V01raW5sQVktZkE2cFVB?oc=5",
-      "snippet": "Special weather statement for significant snowfall in Montreal has been cancelled &nbsp;&nbsp; Montreal Gazette Decades-old daily temperature records broken across southern Quebec ",
-      "pub": "Wed, 16 Dec 2026 04:16:39 GMT",
+      "title": "Major projects legislation C-39 passes Senate, receives royal assent - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWg3U2p1M0ZEeVNMZXpjMWx3My11TFRoSzlwWnJNR0FvUzVxUWVlaHNwRnpwTXdMalFTUzFQU29VQXFValVDbk9Zdk5xRVZ6Xy13YmNiUG9JRXJEQzNPSjBPaC13SjYxTEhQRkZYM2hlTEVRa1hfY3A3ZEw5ODIxVFVEWTl1TWNmYVNlQkFJQ3JMNUwwWUhtZTdMNFN6N2tGcUpBdmFPbmlGV25t?oc=5",
+      "snippet": "Major projects legislation C-39 passes Senate, receives royal assent &nbsp;&nbsp; CTV News Carney’s ‘Build Canada Strong’ Bill C-39 is now law &nbsp;&nbsp; Global News Senate passe",
+      "pub": "Wed, 16 Dec 2026 17:23:37 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Police say a vehicle theft ring used international students as ‘straw buyers.’ Here is how the scam worked - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdGljaUJHTHVhanFPWHVsWFVFNGo0OEJaeng5UmItdkRmampieTNOU0RQTDFadUpYSEYweVBMYmpUVWcyMFlndE1BSmkxUktwd0diTE5VN0traVAzSmVWcDNZWUJrOHZRYXZjekU4LW11Wk0teVRsU1VJaWNmZEJWRFJxa01DUnhfcFZuOTg2ekdGMzJxZU1TblBqNTFLSF9ZY1BRd01JU1pNZ25lSzA3SlFsVUcyOG1xdjVrdXhNdzFCc2hWWGZsTWVram5JZw?oc=5",
-      "snippet": "Police say a vehicle theft ring used international students as ‘straw buyers.’ Here is how the scam worked &nbsp;&nbsp; CTV News See more headlines & perspectives on Google News",
-      "pub": "Wed, 16 Dec 2026 14:44:04 GMT",
+      "title": "Sex education is a must, despite removal of SOGI material, says B.C. rights chief - Castanet",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQU5fUXF2dTRCcmx3LWVFeUJrMmIwUVZzcGZBMUc1MHR2d0VEeDB3c3pyN1pOQ1diSEtjZzl3R2plTXdza3l2dXpscGtZdmdHMmpxajlhQmNLblJBNkF2M1llRUtLVGhwRFllNU1iTmMycnBWM19PVTdzbnBrZ2F4UktrRjMxMFd4T2IxTDRMdVM2cFp6MnF3YWVFWFNuTjAxcXg1VE9WT0lTUVlzQXJzbzNLUkduTDdPUEE?oc=5",
+      "snippet": "Sex education is a must, despite removal of SOGI material, says B.C. rights chief &nbsp;&nbsp; Castanet See more headlines & perspectives on Google News",
+      "pub": "Wed, 16 Dec 2026 18:16:00 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations - CBC",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRF90YUxha25fRFpXZW9RTmk1Zkh3V0M0Q1ljNU9HYlNmQXpyd3d1WVdzZHFKLTZLa0Jhdm1CV1ZSY2k3Wlc4aVVTY0tSaFdnSWpVSVNZQlNYc0hWV0xFVVdxaGxKc0g5UnNqWGUwSTh0Vk5ZVVVwdkJ5Y2VhYVZjeF9XZkVwNVlrTFpIMHc0cVNjM2c?oc=5",
-      "snippet": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations &nbsp;&nbsp; CBC",
-      "pub": "Wed, 16 Dec 2026 11:03:10 GMT",
+      "title": "Research finds over 2,000 burials likely in Winnipeg's Lemay Forest; pedophile chaplain worked at orphanage - CBC",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmNaSXpVdVVIUV9pRXRWU0FuUzhZd0ktdm5LRy1DeEdKT0lGY3AwOFNGd2dfQ25GSVRPaVhJek8xTi11Q2RqOXVna2dTVHdycGdUZ0U3M0N6dVpnWjVsN2RWY01iS2dHUmRZczYtODdoT2pwcC1iVGpaR0JuUk9NeUY3NFdQbUNlcklWTThoQlJINV9EakZ0Zy1WRC12OVpyVkE?oc=5",
+      "snippet": "Research finds over 2,000 burials likely in Winnipeg's Lemay Forest; pedophile chaplain worked at orphanage &nbsp;&nbsp; CBC",
+      "pub": "Wed, 16 Dec 2026 20:10:53 GMT",
       "image": ""
     }
   ],
