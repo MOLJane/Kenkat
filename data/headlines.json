@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-20T22:37:55.132608+00:00",
+  "generated_at": "2026-12-21T01:43:31.675618+00:00",
   "count": 16,
   "items": [
+    {
+      "source": "VOCM",
+      "title": "Road Reopens on Southern Shore Following Collision",
+      "link": "https://vocm.com/2026/12/20/320467/",
+      "snippet": "Route 10 in Witless Bay has fully reopened in both directions following an earlier motor vehicle collision. The closure was in the area of the Souther...",
+      "pub": "Sun, 20 Dec 2026 22:45:54 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2021/12/traffic-alert.jpg"
+    },
     {
       "source": "VOCM",
       "title": "Wood Cutting Permit Changes Coming to Green Bay-White Bay Area",
@@ -59,14 +67,6 @@
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/05/michael-donovan-public-library.jpg"
     },
     {
-      "source": "VOCM",
-      "title": "Major Winter Storm Threatens Christmas Travel Across the U.S.",
-      "link": "https://vocm.com/2026/12/20/major-winter-storm-threatens-christmas-travel-across-the-u-s/",
-      "snippet": "Millions of Americans could face travel disruptions ahead of Christmas as a powerful storm system moves across the country, bringing heavy rain, snow,...",
-      "pub": "Sun, 20 Dec 2026 15:16:36 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/12/472579756.jpg"
-    },
-    {
       "source": "Google News Canada",
       "title": "Second teen charged with murder in Toronto home invasion that left musician dead - Global News",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXpyNkh3T1F4Znd0NnVjRG5JVU1qRTBUakZmdEJQNE5qQURGLVJkZzl2WGVIQi16ck00RmV0c3RwUGtYTVFqX3kyUGctM2VmbHYxRW84UEk0b3BicTJtYXdrVTk5bC1KUktVVWg2QzZCQXFlSXozd25QN0VQRU9FbGQxRTJLOGhweXVwV1pwRFJlX0Nkc09F?oc=5",
@@ -76,17 +76,17 @@
     },
     {
       "source": "Google News Canada",
-      "title": "‘Read the Constitution,’ Massie urges Trump - Politico",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXRNRGZ4VWU2NmgzYjNHTHg1ZllPcGstaTNYTWpYTXN3blo5aFU0VUx6SGFXU0VxamNIVzdhUDJfWmU5dHEwSWtkWVdyNTRjUEc1U2VDRmJYb3h2Zlhwd24wVFVhM2swaWdMS1JpektWMXpEbVJtUDJYOWlDUDB0Z1VjU000bHJ1S1B0bzJHRQ?oc=5",
-      "snippet": "‘Read the Constitution,’ Massie urges Trump &nbsp;&nbsp; Politico Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party &nbsp;&nbsp; The Guar",
-      "pub": "Sun, 20 Dec 2026 19:32:00 GMT",
+      "title": "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C. - CBC",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb0w1NWk4VE4xQ0ZfSmFlQ00xYV8zMWZNQnRWc2dmNHJreTI1U1BGQ1ExeGR4NHBnNFBvc2d6cWpIVmxQWnJpUmpxOXRKU0dDQzZZS3k1djgwSlA0ZktaVDl5Wl91c3RidUdlUHpuT2pQTVBNZGlsMmNHbUxUTVdBVW9oMA?oc=5",
+      "snippet": "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C. &nbsp;&nbsp; CBC Alberta boy dies after avalanche during B.C. snowmobiling trip &nbsp;&nbsp; Globa",
+      "pub": "Mon, 21 Dec 2026 00:45:00 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
       "title": "Woman who stood through sunroof during suspected Toronto drunk-driving crash dies: police - National Post",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaVhHSkY0emRQV2ZaUHh3WXJFNHh4MUtLbG1GYWdOemFSWWY2SGx5bU4xQ0hYLUhqTHZxMElNallCM2VKczktb09tZGFZWkpiUzhyNjVDbHVyUzJuS2FpdzZ6dTEwNXBsRlc2WU5Tb3p6NGZmVEwzbXI0MWV5NEY1YWJB?oc=5",
-      "snippet": "Woman who stood through sunroof during suspected Toronto drunk-driving crash dies: police &nbsp;&nbsp; National Post Woman standing through sunroof dies six days after suspected im",
+      "snippet": "Woman who stood through sunroof during suspected Toronto drunk-driving crash dies: police &nbsp;&nbsp; National Post Woman who stood out of sunroof during alleged drunk driving cra",
       "pub": "Sun, 20 Dec 2026 18:16:05 GMT",
       "image": ""
     },
@@ -100,34 +100,34 @@
     },
     {
       "source": "Google News Canada",
-      "title": "Dozens injured at Israel’s biggest protest yet against new government - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm8yWkVOd2RUcFNyOV9OSGpUN2hNMjNwUzJCYXEzUzF2WGk3ZUpxYlZqbU5aV2tpWGVuZS1WMldyT1l6RVNKVDBEb1RXZ3NuTnBXTUg2d25TVEFNS3JaWXcxMVkzb1lXYUVrNDhwTmJMUjdwQXFta2NJZHN4dzRzM2ZXUzBQY2swRDZzcU5obi1McHRhYTNFal9CXy1qVFdYYjgxZmM1U0RlYTTSAbABQVVfeXFMT1AzMFNuVUpuVVE5aU1lX3NubndwN1NlZE1oc3paUTJIOTE3cU80bXloU1ZOUjgxbmVQeVY3MHVPYXE2enVqMjJpbndoYlVfa1Q2dFJrcTVfUDNmQUY5a0dLQ3oyaEEtSExwemhGYXZ4QmZ4RXV2WHJUdzJkZWtyU013UHlCUjVpOVJnWC1MY1Z6enJXMjFWOHJPRVpKODUxd0hwTWVmWHA3SW1JQmJPRks?oc=5",
-      "snippet": "Dozens injured at Israel’s biggest protest yet against new government &nbsp;&nbsp; Al Jazeera Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured &nbsp",
-      "pub": "Sun, 20 Dec 2026 08:14:01 GMT",
+      "title": "5-alarm fire in Saint-Henri forces evacuations and power outage - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnVMelRHZHcxU1M5WlBneFQyNGZlcUpNSUVMQkY1RktHMUhTTms4UVdCaVFIOXRiNkpFM1dYNzRIblVDUTQ3OWpnaHMtSXM5YjZzaEF4Q2NXVld4NVEycGdNQS1IM01pRzZQTkc4Sm5ESktUcS1BaE5nNU1FVkxwdmFuSmZEc1FwNnZ6bDYzSFprWmRTVXFVT2ZtRFdJV3Zp?oc=5",
+      "snippet": "5-alarm fire in Saint-Henri forces evacuations and power outage &nbsp;&nbsp; CTV News 5-alarm fire ravages residential and commercial building in Montreal's Saint-Henri &nbsp;&nbsp",
+      "pub": "Sun, 20 Dec 2026 15:09:15 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Powerful storm threatens Newfoundland with up to 70 cm of snow - The Weather Network",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUdxWTlnZ1pkTVRzcVNZT21TdEJWTHUyUFA4VEdyM0w0b1F3Qzk1STlHQ3A0ZUZ3MDdEZVE4cmRYSUtpbUJrckxPU0FWODk1ekZyWnU5Sm8wQ3h5VHJfM29NUzA5c0hpRFNZejVKNE50dVpDUDBPTjh0aWxFcE9sc3pfYzVfRlJhMnhZS0JXa21jeEx4MkxVVDUtSXMxeF9GS1llYXJhNGRBZVVycTlQa1JiNA?oc=5",
-      "snippet": "Powerful storm threatens Newfoundland with up to 70 cm of snow &nbsp;&nbsp; The Weather Network Second Snow Storm in a Week Starting in the East and Spreading Province-Wide &nbsp;&",
-      "pub": "Sat, 19 Dec 2026 16:29:00 GMT",
+      "title": "‘Read the Constitution,’ Massie urges Trump - Politico",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXRNRGZ4VWU2NmgzYjNHTHg1ZllPcGstaTNYTWpYTXN3blo5aFU0VUx6SGFXU0VxamNIVzdhUDJfWmU5dHEwSWtkWVdyNTRjUEc1U2VDRmJYb3h2Zlhwd24wVFVhM2swaWdMS1JpektWMXpEbVJtUDJYOWlDUDB0Z1VjU000bHJ1S1B0bzJHRQ?oc=5",
+      "snippet": "‘Read the Constitution,’ Massie urges Trump &nbsp;&nbsp; Politico Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party &nbsp;&nbsp; The Guar",
+      "pub": "Sun, 20 Dec 2026 19:32:00 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Snowfall warning issued for Calgary - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkZxN0xpYy03ZnhEMkhDcGhGeG9hT29tNV9vci1sR2RneDJLaUI3aXdYWHRVdEFnMVRMeUFDTUx6WE9TVTdoUFdVM2ZOZTJFX0NpMmJhMC02TjkzTHpiMHM5bTd4UU0xRUIyc2JsbUcxUTltT2tJZ2sxUm1Rd2ZrNzZxU2d0dUthRkRQVFBPeU5xOXNMUE9FMEtsRGhnUE9QMmJHUzVoWGtXWFVHaEJBSXcwaDNqc0FCSmRsNkgydw?oc=5",
-      "snippet": "Snowfall warning issued for Calgary &nbsp;&nbsp; CTV News Up to 30 cm of snow, bitter cold to grip the Prairies ahead of Christmas &nbsp;&nbsp; The Weather Network Up to 50 cm of s",
-      "pub": "Sun, 20 Dec 2026 18:15:29 GMT",
+      "title": "‘We have to get them out sooner rather than later’: B.C. orcas struggle to escape - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU0FGTTZjNjJIaUowdmZxaWsybm16bjhVTW90elExZEF4WkllT2NzMTBtSkZQMWFwWXVkTTdLMmFoSFlpVm5Gckt5MUh6Tko5cjJlU0NFbk5Ib19ZY251emRQMDFGZjJ1eExXbzhKRDFUQmFVMEZTYlROczhXM28zSVB6dVd3bVZnLWd0U05qTnEydzhNQXhPLVFlRy1ueTRKb0twSFNjdEZLR1liTFRBM2JTVFItdw?oc=5",
+      "snippet": "‘We have to get them out sooner rather than later’: B.C. orcas struggle to escape &nbsp;&nbsp; CTV News See more headlines & perspectives on Google News",
+      "pub": "Sun, 20 Dec 2026 11:00:00 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care - CBC",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWFQOEpQc3FRaGhJZFZZQ0d1T2pNX0pGYi1RUDZvNXZ1aFJ3MkU1NUxiNFJMMW4wcmcyOTBaT2dGR24wNWQtQmN3elVIRkd6b3hNa1NUN09hRFZCUWs0U0d3Y1pHOEJyak52d1dUZi13ckFsaHJ5RW1JSS0zeXhJRmFQTkhVdngxcGg2SmZTQTBic0RhcVBzakxtdVFkQ3owWTVxcA?oc=5",
-      "snippet": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care &nbsp;&nbsp; CBC Ottawa agrees to cover trauma care for CFB Wainwright firefighters after uni",
-      "pub": "Sun, 20 Dec 2026 02:28:04 GMT",
+      "title": "Winter Blast Coming; Central Nfld to be Buried - VOCM",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXlhRWx4aVVDMTJ4dFl0QThjLXpoR0l0ajdlZmdkLTNJcFJieC1wSTlaLVdSem5JV2Jfc25WSm82ekpwbDRlR211QTlvZjF2R0RsZVpzNktIQnVoaXQzZnJOb3JqaWVnM3hhQXhURWRVS1pFS3kyRE83X3RLTUl4VFo1VjdUalNKd0tQVzdxZlJGY3lGUlVaeWhtNmdMazF6bDdtQ1pRQ1c?oc=5",
+      "snippet": "Winter Blast Coming; Central Nfld to be Buried &nbsp;&nbsp; VOCM Another major storm heading toward Newfoundland and Labrador &nbsp;&nbsp; NTV News Coastal storm to bring snow to p",
+      "pub": "Sun, 20 Dec 2026 20:16:00 GMT",
       "image": ""
     }
   ],
