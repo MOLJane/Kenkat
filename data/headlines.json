@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:23:35.888736+00:00",
+  "generated_at": "2026-12-25T00:27:40.364305+00:00",
   "count": 16,
   "items": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "source": "VOCM",
-      "title": "Newfoundland Salmon Heads South as Grocery Stores Rely on Imports",
+      "title": "Local Farmed Salmon Exported, While Product on Stove Shelves Brought In",
       "link": "https://vocm.com/2026/12/24/322584/",
       "snippet": "Some might find it rather odd that the Atlantic salmon you see on the supermarket shelves in Newfoundland does not come from this province, even thoug...",
       "pub": "Thu, 24 Dec 2026 19:19:16 +0000",
@@ -32,14 +32,6 @@
       "link": "https://vocm.com/2026/12/24/yellow-warning-rainfall-in-effect-red-bay-to-lanse-au-clair/",
       "snippet": "Issued: 3:52 p.m. AST Thursday 24 December 2026In effect for: Red Bay to L'Anse-au-ClairHeavy rain is expected. The ground has a reduced ability to ab...",
       "pub": "Thu, 24 Dec 2026 14:57:11 +0000",
-      "image": ""
-    },
-    {
-      "source": "VOCM",
-      "title": "Yellow Warning – Freezing Rain in effect. Labrador City and Wabush",
-      "link": "https://vocm.com/2026/12/24/yellow-warning-freezing-rain-in-effect-labrador-city-and-wabush/",
-      "snippet": "Issued: 3:53 p.m. AST Thursday 24 December 2026In effect for: Labrador City and WabushFreezing rain continues.Locations: Labrador City and Wabush .Fre...",
-      "pub": "Thu, 24 Dec 2026 14:56:25 +0000",
       "image": ""
     },
     {
@@ -60,18 +52,34 @@
     },
     {
       "source": "VOCM",
-      "title": "Special Weather Statement ended. Burin Peninsula",
+      "title": "Special Weather Statement in effect. Deer Lake – Humber Valley",
       "link": "https://vocm.com/2026/12/24/special-weather-statement-in-effect-deer-lake-humber-valley/",
-      "snippet": "Issued: 3:53 p.m. NST Thursday 24 December 2026In effect for: Burin Peninsula",
+      "snippet": "Issued: 3:53 p.m. NST Thursday 24 December 2026In effect for: Deer Lake - Humber ValleyRain and strong winds are expected over the Christmas period.Lo...",
       "pub": "Thu, 24 Dec 2026 14:22:24 +0000",
       "image": ""
     },
     {
+      "source": "VOCM",
+      "title": "Orange Warning – Rainfall in effect. Channel-Port aux Basques and vicinity",
+      "link": "https://vocm.com/2026/12/24/orange-warning-rainfall-in-effect-burgeo-ramea/",
+      "snippet": "Issued: 3:51 p.m. NST Thursday 24 December 2026In effect for: Channel-Port aux Basques and vicinityVery heavy rain is expected. The ground has a reduc...",
+      "pub": "Thu, 24 Dec 2026 14:21:02 +0000",
+      "image": ""
+    },
+    {
       "source": "Google News Canada",
-      "title": "ECCC warns of ‘dramatic’ temperature shift, winds and up to 30 cm of snow - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWJXRkt0a25yTWhrMXhUYzZ0bUczYm9rdnpPZHN2dUpHZnpVb3JYWEtqanRtdmhmdTB3djBPcTQzVXdPekFUN19UWWJmUXR0eEozUGliRVQtMzJaa0RlVkh6TWJkYmxkX2U4N05KRGVHbDY4UEdqOG9qNVdtN0s3ZEdSMmIza3FnS3l1cG4yd1prRldoLUMyQ3ZEVlFHUTFnaUpaYzBrNmdLV1FZakVn?oc=5",
-      "snippet": "ECCC warns of ‘dramatic’ temperature shift, winds and up to 30 cm of snow &nbsp;&nbsp; CTV News Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. fl",
-      "pub": "Thu, 24 Dec 2026 12:57:51 GMT",
+      "title": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights - CBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LemtFWENUSXZ1Qlk0YUh1dXlGdzF3NHFCQ29TSWxqQkRsaVdvM0xCbllERV90eEVGSVlwN1ZTQlltWHBjYlVtanBzSjRSQVZpMXloX2JSd2N1S1dLLS1JWV93QjRHZDVvbTQwbDRzVmVMWExjN2M4?oc=5",
+      "snippet": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights &nbsp;&nbsp; CBC Several weather warnings issued across N.S. for Christmas Day &nbsp;&nbsp",
+      "pub": "Thu, 24 Dec 2026 23:57:46 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "Federal judge dismisses lawsuit to block Trump’s presidential library in Florida - MS NOW",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3ZOLW5xSjk3QlhKN2ZGaDNvYmJXcVdITXJuTnY3UUNYVjUybmJwdjNZc3pLZU9PSDVDY1lPMjZUOWJ0WGdCX3h0VlVmSUxJRk5McGhVaFRCVzZSeEhCc2k2TUR1eWZRTG94VkRtS2p5dWl4RW5pdVZ2Mi0waFI4ajZXSDhzNWNpRGhYQ1R6OG80Uk5Qa1dpcHZtNl8tVjBSRWZDaXdB?oc=5",
+      "snippet": "Federal judge dismisses lawsuit to block Trump’s presidential library in Florida &nbsp;&nbsp; MS NOW Judge tosses legal challenge to Trump’s planned Miami presidential library &nbs",
+      "pub": "Thu, 24 Dec 2026 07:00:44 GMT",
       "image": ""
     },
     {
@@ -84,50 +92,42 @@
     },
     {
       "source": "Google News Canada",
-      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
-      "snippet": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire &nbsp;&nbsp; CBS News Ukraine and European allies call for 48-hour truce to extend into January ",
-      "pub": "Thu, 24 Dec 2026 11:35:00 GMT",
+      "title": "Record El Nino unleashes deadly South American floods ahead of holidays - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3NTdEk2ajVnTDUzSDJzYW82c1RMWHNQamxiUmNpQWhESnVvX21sYVkyV3JJWXkxV3dOa0pOT2RyeC0zTXVhYmg0MDJmN1NKZzhUdWprZWEyYW9iTnh0THZ3MEx6UXdIN2VWLUZXcXZTTjB2V3VkZjR6N1lHbGtvUktfOEhjOUw0VzY5MmJ3bnZWejJoSnVFRkplWnhTZ2JDNFljSTVwZmEtTTRVUnF0dkdrY9IBuAFBVV95cUxNRWxFRjJja0c2cHFUX1VJa3AyZ3JEZTlYXy1lNjVNSkhzTjNwa0pvcVN5dXpLRjR2UHZycVNFQkR3Q2VLZ002c0NZY2R4YXFXZU11NnU0N1RmalcwX2dlT1pJZExXU2R6clBzaUJzSVB6TFhLd1VqdklVWVd4c21McjNQMHJERnA3bWZXTk1zOWk0cF90UjJaMi1DeWFXSGg0dEplMnNQbWc4VTZmQlFsVlhnZlg5UHdW?oc=5",
+      "snippet": "Record El Nino unleashes deadly South American floods ahead of holidays &nbsp;&nbsp; Al Jazeera Heavy rains tied to strongest El Niño on record sweep South America &nbsp;&nbsp; CBC",
+      "pub": "Wed, 23 Dec 2026 21:34:51 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Some Residents in Metro into Fourth Day Without Power - VOCM",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlFNdWp3UjZ2WVJPQkVhenZnVGlhN1dOSndtWmVyb2RxT25ac0Q1VUd1S3Q2bGNKQUxJbmlfclpZLVRFM2VQS2ppNTdFLUxfTmNtNkhwWTB2LUhpTUVmaE9MemlISDk4QTdHam0yMUxyQ3pKcVFRRTVybk5vOUt0bXQtUmFKVy0wUkE?oc=5",
-      "snippet": "Some Residents in Metro into Fourth Day Without Power &nbsp;&nbsp; VOCM See more headlines & perspectives on Google News",
-      "pub": "Thu, 24 Dec 2026 10:06:00 GMT",
+      "title": "Two people critically injured in early morning hit-and-run in Queen West - CityNews Toronto",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdmY3enFWcU15NTg3V2JlOU1LT092R1lpSDVJZzVwRVhoU2dINjltbDBNVmNveFBMYzFNSzhSOTM3M19OVGwtY3c1YlBJb3gzMmRWNU0wRExSTWpqNWdFMGxHem1IZ2xmYmV4Smo2aV92VEFUeFN0STk5MzNFeF94dFF0RzZ3Rjg2anZPNU5neTNuZklfTnJXTEZZanFoY1d1M0RFM0hKZDJlcDgwUFRKcUh3?oc=5",
+      "snippet": "Two people critically injured in early morning hit-and-run in Queen West &nbsp;&nbsp; CityNews Toronto Woman dead, driver facing impaired charges after two pedestrians struck in do",
+      "pub": "Thu, 24 Dec 2026 11:44:00 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Emergency Management Minister urges the public to prepare for disruptions - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDgzcXRvdldNbzRtZm15amtXWkpyUEhWNk9ocW1IaGt2enBfU1hKY0R2dFM5QnJSZjdIdGFyMGpqclotUW9meUQxTWFjRzhwUFhWSXoxbHhQckZkajB5NWFRTlc4TnJmemZXdzc3Mi16amZOTFB0bFBVSTZ2MnpNQl9fNWF5ZlQtWXRvRDhFSklTTTk3U19kY1RIV05YS3hZVEpmRDE0eFZGU1FQXzRF?oc=5",
-      "snippet": "Emergency Management Minister urges the public to prepare for disruptions &nbsp;&nbsp; The Globe and Mail Why some Canadian banks have run low on cash this week &nbsp;&nbsp; CBC Ba",
-      "pub": "Thu, 24 Dec 2026 10:03:25 GMT",
+      "title": "Why some Canadian banks have run low on cash this week - CBC",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3WVFDTW9Ja3d6SDMzMHFkX056UGtCbGlWSmd5ZkdxeG5nOTZzR2VLd3lORkRHNTlWME13d0FRMHlSaWt1N0hlNGYyZmNNd0RvOVV6V2pRNTUtb29FUDBaUmw0eC1jQWppRUplLUpVNVY0YkpzalhEcg?oc=5",
+      "snippet": "Why some Canadian banks have run low on cash this week &nbsp;&nbsp; CBC Are banks running out of cash? Bank of Canada says cash withdrawals ‘over and above regular holiday demand’ ",
+      "pub": "Thu, 24 Dec 2026 09:02:11 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Woman dead, driver facing impaired charges after two pedestrians struck in downtown Toronto - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3ZWTkthQlJmQU9wS0Z3VDBKejdVamxhU05MTm9LVnRNTzhKZm5pVi1aOFAwUG9rOUZ5V2dKZkJ2OFoxNWE4Q2lPUjdMbV9jUUk1dWRJeWwyX1lBcDRsek9ZMl8tVUN3QVozcGFLU1dvYklpMzROOHMydlBrR0VkTkRsUU9xbnpCOWlfTVZ2NGJrSmVjdUtfQkFCUlVPRHkxZnQ1QTNrdWtlR1M1cERmUDlJLWxoWmlkVlJacA?oc=5",
-      "snippet": "Woman dead, driver facing impaired charges after two pedestrians struck in downtown Toronto &nbsp;&nbsp; CTV News Two people critically injured in early morning hit-and-run in Quee",
-      "pub": "Thu, 24 Dec 2026 11:53:48 GMT",
+      "title": "Canada moves ahead with $10B military base expansions in the North - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGpaTmJqaHJnSi1kRktyOEViNW1XX1BSbjdkUGx2LWp3VEMteG5UWjI2Z3RNX2V3LXJQLTgzaXpCd1lhZHdTRTJjSzFKQU9reU8waTg5N3ljYnpOX3QwdjJWMzVGT0plUTZFam84eUFlLXJmenctXzdxYXJPUmJhT2pIRklxMkVCdERSazFIRk5Lb2F6Y09tWEQzUDhaQ3Y2X2dv?oc=5",
+      "snippet": "Canada moves ahead with $10B military base expansions in the North &nbsp;&nbsp; CTV News See more headlines & perspectives on Google News",
+      "pub": "Thu, 24 Dec 2026 19:10:10 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Jewish advocate and anti-hate activist Bernie Farber dies at 75 - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUzk3OHBSZGRhRlJSVWNIbThyd05rTml3bUpaeVdqRy0yT1VRT1lqVjEta1BlX0NUSDJwYXMycWpHU3VwSjkyeXhKN21EMk5qT0ZaYlFfZXJJQTFOdnFWdGp1b29iWGdIQ3M4NFZ4MllQVG13Wk9sZ0NZYklsR090V0IxV0VlN2NwYkxiZS1YcnBhZnlQZm92WTExUmgwZ2lCUGtZbXB3?oc=5",
-      "snippet": "Jewish advocate and anti-hate activist Bernie Farber dies at 75 &nbsp;&nbsp; CTV News See more headlines & perspectives on Google News",
-      "pub": "Wed, 23 Dec 2026 23:57:51 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "Landlord of Old Montreal building where fatal fire took place sues Airbnb, tenant for $22.5M - CBC",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHN6UFIzcG1Wb0diQm9pc0huRjNQeU1vZV9aVllHSlJqQk9Sb3JIbHVXMkhvUjVqZHJIaDdQX1JwSmg0TlAydExnMU1WMDJfVl9GNjBBWlBOWE9kVUxrSFZXTUJwSjNLZTZ5eVFuZ2pzVEZNeDdUWDkySWE2blI2TQ?oc=5",
-      "snippet": "Landlord of Old Montreal building where fatal fire took place sues Airbnb, tenant for $22.5M &nbsp;&nbsp; CBC See more headlines & perspectives on Google News",
-      "pub": "Thu, 24 Dec 2026 17:45:13 GMT",
+      "title": "Bernie Farber, Jewish activist, dedicated his life to fighting hate - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEFoSUVCblVkZW9tbWZFZW5oUGl5R09oYzRMNzEwejN6TkVUaEdmdlRMTDFWTXdqQUU0dUpIcTdQTTdDR3ZMSjFOUDR6SGNBakstcWhDU1Y2azBvNFhfT0djVXhUbmkxYW0wZFRUMC1lOGdUNTNyZlBham83NGcyV3cyc2RHbkpnN2VtX0JpeGZWeHR4RzJHS3YzLURXLW15bmFNZVVn?oc=5",
+      "snippet": "Bernie Farber, Jewish activist, dedicated his life to fighting hate &nbsp;&nbsp; The Globe and Mail See more headlines & perspectives on Google News",
+      "pub": "Thu, 24 Dec 2026 02:33:01 GMT",
       "image": ""
     }
   ],
