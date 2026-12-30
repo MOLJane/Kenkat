@@ -1,11 +1,43 @@
 {
-  "generated_at": "2026-12-29T19:26:09.511426+00:00",
+  "generated_at": "2026-12-30T00:53:11.431544+00:00",
   "count": 16,
   "items": [
     {
       "source": "VOCM",
+      "title": "Special Weather Statement in effect. Cartwright to Black Tickle",
+      "link": "https://vocm.com/2026/12/29/special-weather-statement-in-effect-cartwright-to-black-tickle-4/",
+      "snippet": "Issued: 3:55 p.m. AST Tuesday 29 December 2026In effect for: Cartwright to Black TickleAdverse winter weather is expected.Locations: Cartwright to Bla...",
+      "pub": "Tue, 29 Dec 2026 19:55:08 +0000",
+      "image": ""
+    },
+    {
+      "source": "VOCM",
+      "title": "Yellow Warning – Rainfall in effect. Red Bay to L’Anse-au-Clair",
+      "link": "https://vocm.com/2026/12/29/yellow-warning-rainfall-in-effect-red-bay-to-lanse-au-clair-2/",
+      "snippet": "Issued: 3:52 p.m. AST Tuesday 29 December 2026In effect for: Red Bay to L'Anse-au-ClairHeavy rain is expected. The ground has a reduced ability to abs...",
+      "pub": "Tue, 29 Dec 2026 19:52:18 +0000",
+      "image": ""
+    },
+    {
+      "source": "VOCM",
+      "title": "Air Canada Listed as One of Worst Airlines Across Globe in Annual Ranking",
+      "link": "https://vocm.com/2026/12/29/394229/",
+      "snippet": "A company that helps with airline compensation and claims says Canadian airline giant Air Canada is one of the worst in the world. AirHelp evaluated 1...",
+      "pub": "Tue, 29 Dec 2026 20:48:51 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2022/06/airplane-air-canada-cloud-sky-plane-flight-travel-3.jpg"
+    },
+    {
+      "source": "VOCM",
+      "title": "New Study Sheds Light on Unique Challenges Police Officers Facing Across Province",
+      "link": "https://vocm.com/2026/12/29/394902/",
+      "snippet": "A new study found that the duty belt for RCMP officers in Newfoundland and Labrador continues to grow, leading to significant mental health concerns. ...",
+      "pub": "Tue, 29 Dec 2026 19:34:29 +0000",
+      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/11/rcmp-royal-canadian-mounted-police-2026-25.png"
+    },
+    {
+      "source": "VOCM",
       "title": "GF-W RCMP Arrest Man for Dangerous Driving Following ATV Incident",
-      "link": "http://vocm.com/2026/12/29/gf-w-rcmp-arrest-man-for-dangerous-driving-following-atv-incident/",
+      "link": "https://vocm.com/2026/12/29/gf-w-rcmp-arrest-man-for-dangerous-driving-following-atv-incident/",
       "snippet": "A 31-year-old man's getaway from police was cut short yesterday morning after his ATV got stuck in a snowbank. RCMP were patrolling the Union Street a...",
       "pub": "Tue, 29 Dec 2026 18:40:09 +0000",
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2024/01/rcmp-royal-canadian-mounted-police-patch-stock-logo.jpg"
@@ -13,7 +45,7 @@
     {
       "source": "VOCM",
       "title": "US Airstrikes on Cuba Violate International Law, says UN",
-      "link": "http://vocm.com/2026/12/29/397390/",
+      "link": "https://vocm.com/2026/12/29/397390/",
       "snippet": "The UN says US airstrikes on Cuba are a violation of international law, while its American ambassador to the international body says President Donald ...",
       "pub": "Tue, 29 Dec 2026 18:35:53 +0000",
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/12/emergency-un-meeting-via-united-nations-youtube.jpg"
@@ -21,7 +53,7 @@
     {
       "source": "VOCM",
       "title": "Local Harvester Advocating for Higher Cod Quota as Stock Rebuilds",
-      "link": "http://vocm.com/2026/12/29/395748/",
+      "link": "https://vocm.com/2026/12/29/395748/",
       "snippet": "A long-time player in the fishing industry in Labrador is calling on the federal government to earmark a dedicated cod quota to it in the 2027 cod man...",
       "pub": "Tue, 29 Dec 2026 18:32:07 +0000",
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2021/05/ccfi-cod.jpg"
@@ -29,105 +61,73 @@
     {
       "source": "VOCM",
       "title": "Increased Usage of GLP-1 Drugs Impacting Grocery Bills, Snack Food Trends",
-      "link": "http://vocm.com/2026/12/29/394745/",
+      "link": "https://vocm.com/2026/12/29/394745/",
       "snippet": "Signs of increased use of GLP-1 drugs is starting to show in trends at the supermarket. Drugs like Ozempic and Wegovy, commonly prescribed for type 2 ...",
       "pub": "Tue, 29 Dec 2026 18:03:57 +0000",
       "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2026/05/grocery-food-generic-isle.png"
     },
     {
-      "source": "VOCM",
-      "title": "US Strike on Cuba Raises Questions Over Trump’s Taiwan Policy",
-      "link": "http://vocm.com/2026/12/29/us-strike-on-cuba-raises-questions-over-trumps-taiwan-policy/",
-      "snippet": "President Donald Trump's decision to launch a military strike against Cuba has raised questions about the potential implications for US relations with...",
-      "pub": "Tue, 29 Dec 2026 17:00:29 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/12/654000398.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "Spill on TCH Westbound Near Norris Arm Slowing Down Traffic",
-      "link": "http://vocm.com/2026/12/29/traffic-slowed-on-tch-near-norris-arm/",
-      "snippet": "RCMP are warning residents of a messy spill on the TCH near the Norris Arm Exit. Those traveling westbound can expect slowdowns near the waste managem...",
-      "pub": "Tue, 29 Dec 2026 16:26:41 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2021/12/traffic-alert.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "RCMP Arrest Ontario Woman Following Clarke’s Beach Stabbing",
-      "link": "http://vocm.com/2026/12/29/395422/",
-      "snippet": "A 63-year-old Ontario woman has been arrested following a stabbing at a home in Clarkes Beach on Boxing Day. The incident happened shortly after 6:00 ...",
-      "pub": "Tue, 29 Dec 2026 16:19:34 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2019/06/RCMP-Police-Car-Logo-Stock-2.jpg"
-    },
-    {
-      "source": "VOCM",
-      "title": "VOCM Year in Review: October",
-      "link": "http://vocm.com/2026/12/29/vocm-year-in-review-october/",
-      "snippet": "Here are some of the stories that made headlines in October 2026. Committee Recommends $22K Pay Rise for MHAs, Additional Increases for Other Roles Ne...",
-      "pub": "Tue, 29 Dec 2026 15:30:09 +0000",
-      "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/900/files/2025/12/year-in-review-october.jpg"
-    },
-    {
       "source": "Google News Canada",
-      "title": "UN Security Council holds emergency meeting, a day after U.S. hit Cuban military facility - CBC",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMldOcjN4YlhEOXM2VERLc3hNaWtPRWcxT1dBV1RJM2VfU241YkI2TVpYbzF5WTMwWFVKcDJvY1lyYXBlb3FISWJYUjdtQ2g1UkhpSjhkNVByYVJFLXZwd0dQaUFaY0xkQWY2WEJqTEx0UVNrTkpocDRMTTBwWkh5eHJEN0t4U05zei04UkpHMC04NFRNTFZIYQ?oc=5",
-      "snippet": "UN Security Council holds emergency meeting, a day after U.S. hit Cuban military facility &nbsp;&nbsp; CBC US strike on Havana in maps and images &nbsp;&nbsp; BBC US and Cuba trade",
-      "pub": "Tue, 29 Dec 2026 18:55:24 GMT",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVo4VFVkYk91QWFrd0hLS0ZxcmlZd0pwS04zbmN3TkVXdmkwb2huS2sta0ltRlhkVFFJNV85ZU5qRThLOFU4R0g1MHIwWjdWYUZIa0FILUxBa2xPa0J2NGlIaEM4aUJ4YW5mX1ctOXlrYU9PamxuZE02b2huVXVBLUJPVWRYeEtXVl9hMWtsc0VWUW84UlVsZVNUUHdqSHg1OXI1bU9tajBSREx6Q2ZXVzlR?oc=5",
+      "snippet": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba &nbsp;&nbsp; Al Jazeera Cuba Live Updates: U.N. Condemns Trump Administration Over Strikes on Havana &nbsp;&",
+      "pub": "Tue, 29 Dec 2026 18:09:12 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "More than 100,000 Quebec households without power during winter storm - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlF0M3N3a0t3V0xTblVxdU9OLUdnU2ZNNy0xQkZOZF9nd2Z0ZURuNlZfS2JjTWJHTHhiLXp0a196TnpjbjhDcW13Nzc5MS1UMUZNNS1YZzNZZ281VDRrWThVd0JYeXBFYlRwclZjenZkWkdJREUyRDdGbTFHVS1ldDFvNHZyQkJwRTM2d292eDNsUmdtcjBsR2JTN1ROWnlGOWtBQTBUN1lBa0tpanJEN1hTZk93VVB0TmRWaDJtUQ?oc=5",
-      "snippet": "More than 100,000 Quebec households without power during winter storm &nbsp;&nbsp; CTV News Power outages and road closures after snowstorm sweeps through Quebec &nbsp;&nbsp; Globa",
-      "pub": "Tue, 29 Dec 2026 11:20:29 GMT",
+      "title": "Father and daughter identified after 3 killed in Montreal park car crash - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlJjZ3cwOFRGblluZGVZU0huMVBfeWNtaTdhdlZqT3lHYTdVRXQtX29ZaUxxaURlRUFqQjFSTXhrQVpHTlRqc1JoOUNVWWFIOGlKQ2hmaGpsMVg4dVF2ME9kVTBmTk82cTlZWklfejBxS2U5N21yMEEyMWVoLVIySnd2YlRiUE96MDRvcF9qc1NHOWdrQ3VFNFJWSWtkVFNFUzFVZ3pfWnNHUmtpbk1CQWtMTQ?oc=5",
+      "snippet": "Father and daughter identified after 3 killed in Montreal park car crash &nbsp;&nbsp; CTV News Father, daughter killed in Montreal park crash had only recently arrived in Canada &n",
+      "pub": "Tue, 29 Dec 2026 23:39:50 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Update: Father, toddler killed after being struck by vehicle in Snowdon park - Montreal Gazette",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2pvNk9IYmtGa2RwTlI3X0dfZEFnS2R6UUVTSml5MnNXUmVIRGZXT3ExZTBPZy1yaUJoYW11b1p6ZDI5c1VXSDVKR3lsZjljRUFPdVc2VmEyNXhGb204UG9WbkhGLUZrNk90Tmk2dkw5NDhXRmo4MVoxRkZFM2NBUEprZ3g5UQ?oc=5",
-      "snippet": "Update: Father, toddler killed after being struck by vehicle in Snowdon park &nbsp;&nbsp; Montreal Gazette 3 dead, including father, 1-year-old daughter, after car veers into park ",
-      "pub": "Tue, 29 Dec 2026 16:12:51 GMT",
+      "title": "Quebec's 1st big snow storm of the season causes power outages, traffic disruptions - CBC",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbVJuNGRGOFViT09FV2FjcXQ0dW9qQkxPcHFhOER1SUtXbWhaY1pQVGFmWHVYRmd2eEYxUkR5dXBSdURyRFRpOUE1dlVybjNRZEU0endKa0tEMDhnY25wMWs5MDdTaHA1eEVCa0hXeDAxNG95dnBGeFYzM25GMlhNbFFTWklkTl9XRzlwU2lBOXZFUQ?oc=5",
+      "snippet": "Quebec's 1st big snow storm of the season causes power outages, traffic disruptions &nbsp;&nbsp; CBC Nearly 100,000 Quebec households without power after winter snowstorm &nbsp;&nb",
+      "pub": "Tue, 29 Dec 2026 20:10:00 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "How To Stop the Lawless Warmonger - Robert Reich | Substack",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vOTJQRkYxem82VzZwZ1lNMk1YbUNqRWFIVmRodFhXUzhWMkVZN0xyY2kyVGZUc2NacTZ2N1Q5by1Fam5xMXVpMzJLOXc1eVdJVExiYmlGelpKR2Z1SE0wY2xya3NEQnZqTG5CdTVPTVFJZw?oc=5",
-      "snippet": "How To Stop the Lawless Warmonger &nbsp;&nbsp; Robert Reich | Substack Trump’s Motives in Cuba Are Obviously Suspect &nbsp;&nbsp; The Atlantic Donald Trump Opens New Front in Push ",
-      "pub": "Tue, 29 Dec 2026 09:02:00 GMT",
-      "image": ""
-    },
-    {
-      "source": "Google News Canada",
-      "title": "Avalanche Canada extends special warning for elevated danger in Alberta, B.C. - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzZnbVVMMnZtQ3V2WkNOcDdlWXhfUDFyUVJubmRMdDVjQ0ZJSTgzVi14YWpNeXBfN1VVb0JtNlVjckk2R2tFVEo3ZGcyU0RXaFBLVUhWdkVwNWUzbWtTUVh5MVhKdVZ1MmN0SERsN3ZyQi0zNnVCelA5eEVSTGhBZXY3WC1zWlpNRmhueXNjRkloNGlvSXZNUndYREJ2NVpFZzBZQmFLS0JzZ29BMGVUTnQ5VjU?oc=5",
-      "snippet": "Avalanche Canada extends special warning for elevated danger in Alberta, B.C. &nbsp;&nbsp; CTV News Special avalanche warning extended for Alberta, BC interior due to high slide ri",
-      "pub": "Mon, 28 Dec 2026 22:36:32 GMT",
+      "title": "Suspect in custody after nurse fatally stabbed at Royal Ottawa, police say - CP24",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnFaRm9XX291dTFLVElRZGdKUWFZUHFiQUFBYVJud3lvbWc3WlRIQU5YcDNzalRTcUQyRnE3VjJoTUc0NWdtejYxOUNnbG1OZk1rS1FPZGZuQkFyWHZYUmJSUVJ3bzJjZEw1QVRUOHZKVGU3M0pUN2pPWmVWSlRXTUZjakZQNkhHVjlJNU92bzFWM1Voc0VDQVVsR3dqcjZpeW5KZzVub0FsTzllR1E4SFpn?oc=5",
+      "snippet": "Suspect in custody after nurse fatally stabbed at Royal Ottawa, police say &nbsp;&nbsp; CP24 Nurse dies following stabbing at Royal Ottawa, police say &nbsp;&nbsp; CBC Nurse fatall",
+      "pub": "Tue, 29 Dec 2026 21:33:49 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
       "title": "U.S., Cuba trade barbs at UN meeting after Trump strike. Live updates here. - CTV News",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2V0XzlwMzNNREoxTFRGRTd2TDRrazNZcUFULW9BVXhHNzM3VkJVdjJYRmdUM2JQdl9LY0lxdzY0SUVTMTFWQzRpbldfZVVnSDNlWS1xbW9wUDdsS1VzUkpyckxqd3RRZ1RscWl6T1hRbFRWQ0F4c21vR3dUakxQQjBBa3paME43X2g0ZFB3X1FuWTNtZ3NWNG5aMWRVU2lGTkh4UUtuRDhpd2JxTWlZN1RZOGFUblZ4dXZwd0psRFBuT1A3dzRZ?oc=5",
-      "snippet": "U.S., Cuba trade barbs at UN meeting after Trump strike. Live updates here. &nbsp;&nbsp; CTV News Trump Lashes Out at France's Macron &nbsp;&nbsp; WSJ US doubles down on claim Cuba",
-      "pub": "Tue, 29 Dec 2026 14:14:31 GMT",
+      "snippet": "U.S., Cuba trade barbs at UN meeting after Trump strike. Live updates here. &nbsp;&nbsp; CTV News Decades before Trump's strikes on Cuba, another U.S. operation ended in disaster |",
+      "pub": "Wed, 30 Dec 2026 00:26:00 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020 - CBC",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUE9PXzBoTnJQdnhhZXdWS3ZPRUpYdUZVbFVHWkRmZGQ0ZnAwTGtfazdPQi05QjFSQVVTTXlrTTRyZ1RzbTZ4M0tYUE5nU1ktUkxHV2xkMngwcXZGcWxkdnhRMlRYeWV6dmliSmxhXzJwUFpFVFloa29uQW4xUVlvNHpQZmhNSUhoUHc0YWlybmVMMVFmUkgybEwtYWN3TzQ?oc=5",
-      "snippet": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020 &nbsp;&nbsp; CBC",
-      "pub": "Tue, 29 Dec 2026 14:05:01 GMT",
+      "title": "Ontario Tech University student killed in Mexico, 3 other Canadians arrested - Global News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGJTcnVyT2d3MVRyNmVvWWdYRzlGSjBkNWZsaFVPWURoeDdnUVdHN3FhY293VTMwNnE0REhYMGJIUGN1SWpwWEdfV1pMWTFqT0ZBZjZza21hVnBNRWlmbmhfVkdSX25xcDM1QU16Q2FRUEZkeTJ1X2VSUkpLb1FYRjFMMXZlSWc?oc=5",
+      "snippet": "Ontario Tech University student killed in Mexico, 3 other Canadians arrested &nbsp;&nbsp; Global News Canadian tourist found dead and three Canadians arrested in Mexico: Global Aff",
+      "pub": "Tue, 29 Dec 2026 22:24:51 GMT",
       "image": ""
     },
     {
       "source": "Google News Canada",
-      "title": "Nearly 20K without power in the Maritimes, wind and rain warnings still in effect - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRldPby1BZ0JGN1Y5Z2FPdVlwMEM2OFRHZ2JnaURXTlM1eWJQSEt0SUNhT3ROYTdOT0h0THVkNms5X2F0cnJCM3NnV0VreXhzc1Nmb2huMUlKazdoSTdxLW5GeXIxZ1JuYTNKUUVBSGVyeXU5MW42NE9CT3BZX0JSM2M5dTdWaEVyX0NRcTFVdS11TkV1Sjc4SmZzdkVMYjduc2dncy1IZ18wdDd6ZlFwWllRNnNTQkgtYVZ4RmI3VWdfUQ?oc=5",
-      "snippet": "Nearly 20K without power in the Maritimes, wind and rain warnings still in effect &nbsp;&nbsp; CTV News Christmas storm in N.B. caused heavy grocery-store losses in rural community",
-      "pub": "Tue, 29 Dec 2026 11:29:47 GMT",
+      "title": "Atlantic Canada faces a sharp cooldown, up to 40 cm of snow possible - The Weather Network",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeUJSdmVYVmk1eDBWcjNuRmZPQV94bExWQ1RIMTFYSnFpUXQyNUdXX25MSjVBVTZBa0M1bVRQUzU2a3NKbkYyQmNlOGJTaFNvT0VMOTJQSUt2dXZaZS1mUWVnZ2FHbTktb2FTNzR2ejUtZzBMVDJ6bzNtd0xpQzJJMjdBSkx1NTZxZEVxUzdrNWh0bVctTDd4VjdxRDRib3dhTVBaY2RzWTFfTjhlSC1jdmVLZnFXMmpaUldCYWFBXzFKRXB6UWhOeGdndE1vLUpo?oc=5",
+      "snippet": "Atlantic Canada faces a sharp cooldown, up to 40 cm of snow possible &nbsp;&nbsp; The Weather Network Christmas storm in N.B. caused heavy grocery-store losses in rural community &",
+      "pub": "Tue, 29 Dec 2026 09:14:00 GMT",
+      "image": ""
+    },
+    {
+      "source": "Google News Canada",
+      "title": "Storm whips B.C. coast with winds in excess of 100 km/h as another approaches - Castanet",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2dMTlVhODZNcEU0OTU2VnBaZ2JoV2Zwa2Z2dnE3REJhY2JDakhDUlQ4RkpqeTRqTkhEdmNJam5ON294cjJlMTN6M0JnQUFUa3NYbUJpczJPNkh0bldpTnkta25oN3l0a0g3NU9jdUt3dHVjRG5XQVhJU1hBNUcyYUtLRjI1WFN1NWpwdXpmVzNfN2R5WW1uQ0RQQ0x5ZGhXdjNSM0VhSmhVUEwxYzNEcFo0RU9WRjQ?oc=5",
+      "snippet": "Storm whips B.C. coast with winds in excess of 100 km/h as another approaches &nbsp;&nbsp; Castanet Vancouver Island, parts of southern B.C. under wind and coastal flooding warning",
+      "pub": "Tue, 29 Dec 2026 18:53:00 GMT",
       "image": ""
     }
   ],
